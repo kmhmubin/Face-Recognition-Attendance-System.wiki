@@ -19,3 +19,10 @@ Increase privacy and security which student cannot be presenting himself or his 
 Our aim is to build up a face recognition system where a human will stand in front of the system and a camera will match the face along with its database.
 There will no extra RFID card people need to carry any more and this system will be the most authentic system of taking attendance. We will try to build this system as efficient as possible.
 
+## Expected Outcomes:
+
+The system stores the faces that are detected and automatically marks attendance.
+
+Ease of use is to manipulate and recognize the faces in real time using. Multiple face detection. Multipurpose software Can be used in different places.
+
+Ease of use is to manipulate and recognize the faces in real time using. Multiple face detection. Multipurpose software Can be used in different places.
