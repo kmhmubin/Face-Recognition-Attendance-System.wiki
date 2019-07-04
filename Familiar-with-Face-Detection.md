@@ -24,6 +24,8 @@ Facial analysis tries to understand something about people from their facial fea
 Facial tracking is mostly present in video analysis and tries to follow a face and its features (eyes, nose, and lips) from frame to frame. The most popular applications are various filters available in mobile apps like Snapchat.
 
 # How does Face Detection work?
-Face detection applications use algorithms that decides whether an image is a positive image (face image) or negative image (non-face image). This is called a classifier. To classify a new image correctly, it is trained on hundreds of thousands of face and non-face images. This feature answers the question “Where are the faces in this picture?”. For each face detected, we get a complete analysis of key points (landmarks) around the eyes, eyebrows, jaw, nose and mouth.
+Firstly the image is imported by providing the location of the image. Then the picture is transformed from RGB to Grayscale because it is easy to detect faces in the grayscale. After that, the image manipulation used, in which the resizing, cropping, blurring and sharpening of the images done if needed. The next step is image segmentation, which is used for contour detection or segments the multiple objects in a single image so that the classifier can quickly detect the objects and faces in the picture.
+The next step is to use the algorithm. The algorithm used for finding the location of the human faces in a frame or image. All human faces shares some universal properties of the human face like the eyes region is darker than its neighbour pixels and nose region is brighter than the eye region.
+
 
 
