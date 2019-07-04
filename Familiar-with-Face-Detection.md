@@ -9,8 +9,10 @@ In colour images, pixels are often represented in the RGB colour model. RGB stan
 Since a computer only understands numbers, every pixel is represented by three numbers, corresponding to the amounts of red, green, and blue present in that pixel. 
 In grayscale (black and white) images, each pixel is a single number, representing the amount of light, or intensity, it carries. In many applications, the range of intensities is from 0 (black) to 255 (white). Everything between 0 and 255 is various shades of grey.
 If each grayscale pixel is a number, an image is nothing more than a matrix (or table) of numbers:
-***
-
+<p align="center">
+<img src="https://github.com/kmhmubin/Human-Face-Recognition-Attendance-System/blob/master/Document%20Metarial/Doc%20Images/How%20face%20detection%20work.png">
+<br>Fig: pixel matrix
+</p>
  
 In colour images, there are three such matrices representing the red, green, and blue channels.
 
@@ -20,4 +22,8 @@ It is distinct from other computer vision technologies that involve human faces,
 Facial recognition involves identifying the face in the image as belonging to person X and not person Y. It is often used for biometric purposes, like unlocking your smartphone.
 Facial analysis tries to understand something about people from their facial features, like determining their age, gender, or the emotion they are displaying.
 Facial tracking is mostly present in video analysis and tries to follow a face and its features (eyes, nose, and lips) from frame to frame. The most popular applications are various filters available in mobile apps like Snapchat.
+
+# How does Face Detection work?
+Face detection applications use algorithms that decides whether an image is a positive image (face image) or negative image (non-face image). This is called a classifier. To classify a new image correctly, it is trained on hundreds of thousands of face and non-face images. This feature answers the question “Where are the faces in this picture?”. For each face detected, we get a complete analysis of key points (landmarks) around the eyes, eyebrows, jaw, nose and mouth.
+
 
