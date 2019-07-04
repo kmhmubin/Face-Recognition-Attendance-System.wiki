@@ -1,4 +1,4 @@
-![Human Face recognition ](https://github.com/kmhmubin/Human-Face-Recognition-Attendance-System/blob/master/Document%20Metarial/Facial-Recognition.jpg)
+![Human Face recognition ](https://github.com/kmhmubin/Human-Face-Recognition-Attendance-System/blob/master/Document%20Metarial/Doc%20Images/Facial-Recognition.jpg)
 # Welcome to the Human Face Recognition Attendance System wiki!
 A System For Everyone :smiley::collision::sunglasses::metal:
 
