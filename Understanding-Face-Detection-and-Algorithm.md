@@ -1,6 +1,6 @@
-Before we start to write the code first we need to understand how it is work. So that our concept is clear.
+Before we start to write the code first we need to understand how the face detection and algorithm works
 
-**How Do Computers “See” Images?**
+# **How Do Computers “See” Images?**
 
 The smallest element of an image is called a pixel, or a picture element. It is
 basically a dot in the picture. An image contains multiple pixels arranged in
@@ -34,11 +34,9 @@ table) of numbers:
 <br>
 <br>Fig: Pixel Matrix
 </p>
-In color images, there are three such matrices representing the red, green, and
-blue channels.
+In color images, there are three such matrices representing the red, green and blue channels.
 
-\newline
-**What Is Face Detection?**
+# **What Is Face Detection?**
 
 **Face detection is a computer technology that is being applied for many
 different applications that require the identification of human faces in digital
@@ -49,7 +47,7 @@ images might contain many objects that aren’t human faces, like buildings, car
 animals, and so on. It is distinct from other computer vision technologies that
 involve human faces, like facial recognition, analysis, and tracking.
 
-**How does Face Detection work?**
+# **How does Face Detection work?**
 
 Firstly the image is imported by providing the location of the image. Then the
 picture is transformed from RGB to Grayscale because it is easy to detect faces
@@ -63,7 +61,7 @@ All human faces shares some universal properties of the human face like the eyes
 the region is darker than its neighbour pixels and nose region is brighter than the
 eye region.
 
-**Face Recognition Algorithm**
+# **Face Recognition Algorithm**
 
 Over the last ten years or so, face recognition has become a popular area of
 research in computer vision and one of the most successful applications of image
@@ -86,7 +84,7 @@ Fisher faces have a similar approach as well as the SIFT and SURF methods. One
 of the oldest (not the oldest one) and more popular face recognition algorithms:
 **Local Binary Patterns Histograms (LBPH).**
 
-**Local Binary Patterns Histograms (LBPH) (1996)**
+# **Local Binary Patterns Histograms (LBPH) (1996)**
 
 Local Binary Pattern (LBP) is a simple yet very efficient texture operator which
 labels the pixels of an image by thresholding the neighbourhood of each pixel and
@@ -98,7 +96,7 @@ is combined with histograms of oriented gradients (HOG) descriptor, it improves
 the detection performance considerably on some datasets. Using the LBP combined
 with histograms we can represent the face images with a simple data vector.
 
-**How LBPH algorithm work step by step:**
+# **How LBPH algorithm work step by step:**
 
 LBPH algorithm work in 5 steps.
 
@@ -170,8 +168,7 @@ Fig: LBP Bilinear Interpolation
 
 
   It can be done by using bilinear interpolation. If some data point is
-  between the pixels, it uses the values from the 4 nearest pixels (2x2) to
-   estimate the value of the new data point.
+  between the pixels, it uses the values from the 4 nearest pixels (2x2) to estimate the value of the new data point.
 
 4.  **Extracting the Histograms:** Now, using the image generated in the last
     step, we can use the Grid X and Grid Y parameters to divide the image into
@@ -185,8 +182,7 @@ Fig: Extracting The Histogram
 
    
 
->   Based on the image above, we can extract the histogram of each region as
->   follows:
+ Based on the image above, we can extract the histogram of each region as follows:
 
 -   As we have an image in grayscale, each histogram (from each grid) will
     contain only 256 positions (0\~255) representing the occurrences of each
@@ -224,7 +220,7 @@ Fig: Extracting The Histogram
     threshold defined.
 
 
-  **References**
+ ##  ### **References**
 
 -   Ahonen, Timo, Abdenour Hadid, and Matti Pietikainen. “Face description with
     local binary patterns: Application to face recognition.” IEEE transactions
