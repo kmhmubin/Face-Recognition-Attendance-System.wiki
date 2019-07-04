@@ -36,8 +36,8 @@ table) of numbers:
 </p>
 In color images, there are three such matrices representing the red, green, and
 blue channels.
-<br>
 
+\newline
 **What Is Face Detection?**
 
 **Face detection is a computer technology that is being applied for many
@@ -116,10 +116,10 @@ LBPH algorithm work in 5 steps.
 -   **Grid Y:** the number of cells in the vertical direction. The more cells,
     the finer the grid, the higher the dimensionality of the resulting feature vector. It is usually set to 8.
 
-1. **Training the Algorithm:** First, we need to train the algorithm. To do so,
+2. **Training the Algorithm:** First, we need to train the algorithm. To do so,
     we need to use a dataset with the facial images of the people we want to recognize. We need to also set an ID (it may be a number or the name of the person) for each image, so the algorithm will use this information to recognize an input image and give you an output. Images of the same person must have the same ID. With the training set already constructed, let’s see the LBPH computational steps.
 
-2.  **Applying the LBP operation:** The first computational step of the LBPH is
+3. **Applying the LBP operation:** The first computational step of the LBPH is
     to create an intermediate image that describes the original image in a
     better way, by highlighting the facial characteristics. To do so, the algorithm uses a concept of a sliding window, based on the parameters radius and neighbours.
 
@@ -173,7 +173,7 @@ Fig: LBP Bilinear Interpolation
   between the pixels, it uses the values from the 4 nearest pixels (2x2) to
    estimate the value of the new data point.
 
-1.  **Extracting the Histograms:** Now, using the image generated in the last
+4.  **Extracting the Histograms:** Now, using the image generated in the last
     step, we can use the Grid X and Grid Y parameters to divide the image into
     multiple grids,as can be seen in the following image:
 
@@ -196,7 +196,7 @@ Fig: Extracting The Histogram
     histogram. Supposing we have 8x8 grids, we will have 8x8x256=16.384
     positions in the final histogram. The final histogram represents the characteristics of the image original image.
 
-1. **Performing the face recognition:** In this step, the algorithm is already
+5. **Performing the face recognition:** In this step, the algorithm is already
     trained. Each histogram created is used to represent each image from the training dataset. So, given an input image, we perform the steps again for
     this new image and creates a histogram which represents the image.
 
