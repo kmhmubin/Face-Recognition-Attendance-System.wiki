@@ -42,7 +42,7 @@ Before we install the open cv in our working environment we need to install
 * [Install Python](https://github.com/kmhmubin/Human-Face-Recognition-Attendance-System/wiki/Installing-Python-and-related-packages)
 * Numpy
 
-**Install Opencv 4:**
+## **Install OpenCV 4:**
 
 We are going to use pip install method.
 
