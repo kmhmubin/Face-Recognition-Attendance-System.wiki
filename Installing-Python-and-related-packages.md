@@ -2,8 +2,7 @@
 
 **Step1: Download the python 3 installers**
 
-First, we need to download the installer from the official website. The download
-a page for Windows at python.org.
+First, we need to download the installer from the official website. The [Python download page for windows](https://www.python.org/downloads/windows/) at [python.org](https://www.python.org/).
 
 Underneath the heading at the top that says Python Releases for Windows, click
 on the link for the Latest Python 3 Release - Python 3.x.x.
